@@ -11,27 +11,27 @@ Add weekly reports from each team member
   * List of goals for the next week
 
 
-# Andrew Wilson
-## Week 1
+## Andrew Wilson
+### Week 1
   * Summary of activities worked on 
   * Major milestones achieved
   * List of goals for the next week
 
 
-# Jordan Anderson
-## Week 1
+## Jordan Anderson
+### Week 1
   * Summary of activities worked on 
   * Major milestones achieved
   * List of goals for the next week
 
-# Matt Nielson
-## Week 1
+## Matt Nielson
+### Week 1
  * Summary of activities worked on 
  * Major milestones achieved
  * List of goals for the next week
 
-# Hayden Rowberry
-## Week 1
+## Hayden Rowberry
+### Week 1
  * Summary of activities worked on 
  * Major milestones achieved
  * List of goals for the next week
