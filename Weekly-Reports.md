@@ -1,9 +1,37 @@
+Members
+* [Andrew Wilson](#andrew-wilson)
+* [Jordan Anderson](#jordan-anderson)
+* [Matt Nielson](#matt-nielson)
+* [Hayden Rowberry](#hayden-rowberry)
+
+
 Add weekly reports from each team member
   * Summary of activities worked on 
   * Major milestones achieved
   * List of goals for the next week
 
 
-[Foo](#foo)
+# Andrew Wilson
+## Week 1
+  * Summary of activities worked on 
+  * Major milestones achieved
+  * List of goals for the next week
 
-# Foo
+
+# Jordan Anderson
+## Week 1
+  * Summary of activities worked on 
+  * Major milestones achieved
+  * List of goals for the next week
+
+# Matt Nielson
+## Week 1
+ * Summary of activities worked on 
+ * Major milestones achieved
+ * List of goals for the next week
+
+# Hayden Rowberry
+## Week 1
+ * Summary of activities worked on 
+ * Major milestones achieved
+ * List of goals for the next week
