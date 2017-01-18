@@ -3,4 +3,5 @@
 
 
 ## Build PYNQ in 2016.3
-[Intruction](https://groups.google.com/forum/#!topic/pynq_project/gmi4_LRF1gg)
+[Instruction](https://groups.google.com/forum/#!topic/pynq_project/gmi4_LRF1gg)
+[Zip for PYNQ 2016.3] (https://drive.google.com/file/d/0B04nVZKd-oFyVEhHNGtJeVZhTkk/view?usp=sharing)
