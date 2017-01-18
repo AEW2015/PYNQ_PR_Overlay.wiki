@@ -9,4 +9,5 @@
 
 ## Git and Vivado
 [Doc](https://www.xilinx.com/support/documentation/application_notes/xapp1165.pdf)
+
 [Video](https://www.xilinx.com/video/hardware/vivado-design-suite-revision-control.html)
